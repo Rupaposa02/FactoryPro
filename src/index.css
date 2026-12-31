@@ -14,11 +14,19 @@
   box-sizing: border-box;
 }
 
+html,
 body {
   font-family: 'Manrope', sans-serif;
+  width: 100%;
   overflow-x: hidden;
   background-color: #0b0d10;
   color: #ffffff;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
 }
 
 a {

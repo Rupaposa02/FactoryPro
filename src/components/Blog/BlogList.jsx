@@ -1,8 +1,6 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
 import './BlogList.css';
-
-
 import img1 from '../../assets/BlogImage1.png';
 import img2 from '../../assets/BlogImage2.png';
 import arrowUpRightOrange from '../../assets/ArrowUpRightOrange.png';

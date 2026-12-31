@@ -31,7 +31,7 @@ export default function LatestBlog() {
               <span>LATEST BLOG</span>
             </div>
             <h2 className="latest-blog-heading">
-              <span className="heading-light">Insights from our</span>
+              <span className="heading-light">Insights from our</span>{' '}
               <br />
               <span className="heading-bold">latest blogs</span>
             </h2>
