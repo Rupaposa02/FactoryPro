@@ -12,7 +12,7 @@ import NotFound from './pages/NotFound/NotFound';
 
 export default function App() {
   return (
-    <BrowserRouter basename='/FactoryPro'>
+    <BrowserRouter>
     <Routes>
       <Route path="/" element={<Home />} />
       <Route path="/about" element={<About />} />
